@@ -1,0 +1,41 @@
+# Version Control
+.git/
+.gitignore
+
+# Node Modules (will be installed fresh during build)
+node_modules/
+backend/node_modules/
+frontend/node_modules/
+
+# Development Files
+frontend/.env*
+backend/.env*
+.env*
+
+# Documentation
+README.md
+*.md
+
+# CI/CD
+.github/
+.gitlab-ci.yml
+
+# IDE and OS
+.vscode/
+.idea/
+.DS_Store
+*.swp
+*.swo
+
+# Docker Files (existing ones for Railway)
+backend/Dockerfile
+frontend/Dockerfile
+docker-compose.yml
+
+# Railway Configs
+backend/railway.json
+frontend/railway.json
+
+# Build Artifacts
+frontend/dist/
+*.log
